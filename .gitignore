@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.DS_Store
+data/raw/*.csv
+data/sample/*.csv
+outputs/*
+!outputs/.gitkeep
+*.db
+*.sqlite
